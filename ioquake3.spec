@@ -30,6 +30,7 @@ Source6:        %{name}-update.autodlrc
 # patches from Debian for openarena compatibility (increase some buffer sizes)
 # big-endian build fix
 #Patch5:		cflags.patch
+BuildRequires:	make
 BuildRequires:  pkgconfig(sdl2)
 BuildRequires:	pkgconfig(xt)
 BuildRequires:	pkgconfig(gl)
